@@ -1,0 +1,89 @@
+.closed {
+  display: none;
+}
+body {
+  background-color: rgb(133, 143, 139);
+}
+.overlay {
+  position: fixed;
+  width: 100vw;
+  height: 100vh;
+  /* background: rgba(110, 109, 109, 0.836); */
+  top: 0;
+  left: 0;
+  backdrop-filter: blur(2px) brightness(60%);
+}
+.model {
+  position: relative;
+  width: 700px;
+  height: 500px;
+  background-color: rgb(74, 34, 189);
+  top: 50%;
+  left: 50%;
+  transform: translateX(-50%) translateY(-50%) scale(1);
+  box-shadow: 7px 7px 16px rgb(39, 39, 39);
+  color: rgb(7, 170, 89);
+  border: 3px solid rgb(115, 117, 122);
+  /* border-radius: 20%; */
+  transition-duration: 2000ms;
+}
+
+.modclosw {
+  transform: translateX(-50%) translateY(-50%) scale(0);
+}
+.inpt2 {
+  margin-top: 20px;
+  margin-bottom: 35px;
+}
+.input {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin-top: 5px;
+}
+.input input {
+  width: 200px;
+  height: 25px;
+}
+.input input ::placeholder {
+  color: rgb(113, 223, 250);
+}
+.input input:focus {
+  outline: 2px solid rgb(59, 229, 252);
+}
+.radio div {
+  display: flex;
+  flex-direction: row-reverse;
+  justify-content: flex-end;
+  gap: 10px;
+}
+.chekbox div {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 25px;
+}
+/* .closebut {
+  margin-right: 0;
+  margin-top: 0;
+} */
+.buttons {
+  display: flex;
+  justify-content: space-between;
+}
+/* .model h3 {
+  margin-left: auto;
+  margin-right: auto;
+  margin-top: auto;
+  margin-bottom: auto;
+  height: 200px;
+  width: 300px;
+}
+.model button {
+  margin-left: auto;
+  margin-right: auto;
+  margin-top: auto;
+  margin-bottom: auto;
+  height: 50px;
+  width: 200px;
+} */

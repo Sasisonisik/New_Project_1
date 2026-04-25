@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./style.css" />
+    <title>Document</title>
+  </head>
+  <body>
+    <h1>Title</h1>
+    <p>
+      Lorem ipsum dolor sit amet consectetur adipisicing elit. Totam quidem quo,
+      corrupti nostrum, porro rerum corporis quas, fuga distinctio commodi
+      beatae voluptas. Itaque et provident incidunt sapiente ex sunt sequi?
+    </p>
+    <h2>Subtitle</h2>
+    <p>
+      Lorem ipsum, dolor sit amet consectetur adipisicing elit. Possimus
+      quibusdam rem nemo cupiditate, earum molestiae quo a fugit, placeat
+      voluptates vel asperiores quae perferendis omnis itaque quos unde esse
+      consequuntur.
+    </p>
+    <button class="openbut">Open modal window</button>
+    <div class="overlay closed">
+      <div class="model modclosw">
+        <h3>Modal window</h3>
+        <form class="sunmit" action="/">
+          <div class="inpt2">
+            <div class="input">
+              <label for="Name">Name:</label>
+              <input
+                name="Name"
+                placeholder="==> Name here <=="
+                id="Name"
+                type="text"
+              />
+            </div>
+            <div class="input">
+              <label for="SurName">Surname:</label>
+              <input
+                placeholder="==> Surname here <=="
+                name="SurName"
+                id="SurName"
+                type="text"
+              />
+            </div>
+            <div class="input">
+              <label for="Age">Age:</label>
+              <input
+                name="Age"
+                placeholder="==> Age here <=="
+                id="Age"
+                type="number"
+              />
+            </div>
+            <div class="radio">
+              <div class="input">
+                <label for="MGender"><== Male:</label>
+                <input
+                  value="MGender"
+                  name="gender"
+                  id="MGender"
+                  type="radio"
+                />
+              </div>
+              <div class="input">
+                <label for="FGender"><== Female:</label>
+                <input
+                  value="FGender"
+                  name="gender"
+                  id="FGender"
+                  type="radio"
+                />
+              </div>
+              <div class="input">
+                <label for="IGender"><== Others:</label>
+                <input
+                  value="IGender"
+                  name="gender"
+                  id="IGender"
+                  type="radio"
+                />
+              </div>
+              <p>What do u know from this?:</p>
+              <div class="chekbox">
+                <div class="input">
+                  <label for="HTML">HTML</label>
+                  <input name="gender" id="HTML" type="checkbox" />
+                </div>
+                <div class="input">
+                  <label for="CSS">CSS</label>
+                  <input name="gender" id="CSS" type="checkbox" />
+                </div>
+                <div class="input">
+                  <label for="JS">JS</label>
+                  <input name="gender" id="JS" type="checkbox" />
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="buttons">
+            <button class="sunmit" type="submit">Complete</button>
+            <button class="closebut">Close modal window</button>
+          </div>
+        </form>
+      </div>
+    </div>
+    <script src="./script.js"></script>
+  </body>
+</html>
