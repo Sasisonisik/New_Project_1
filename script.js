@@ -22,7 +22,6 @@ overlay.addEventListener("click", overlayclick);
 userform.addEventListener("submit", function (event) {
   event.preventDefault();
   const data = new FormData(userForm);
-    
 });
 // window.addEventListener("click", function(event) {
 //     event.target

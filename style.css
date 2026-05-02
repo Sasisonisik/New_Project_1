@@ -31,7 +31,8 @@ body {
 .modclosw {
   transform: translateX(-50%) translateY(-50%) scale(0);
 }
-.inpt2 {
+.inpt2,
+.stin {
   margin-top: 20px;
   margin-bottom: 35px;
 }
